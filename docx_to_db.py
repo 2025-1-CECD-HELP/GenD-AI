@@ -4,7 +4,7 @@ from docx import Document
 from docx.table import Table
 from docx.text.paragraph import Paragraph
 from pinecone.grpc import PineconeGRPC as Pinecone
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 import string
 import secrets
 import json
